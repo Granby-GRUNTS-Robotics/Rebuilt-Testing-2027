@@ -42,11 +42,9 @@ public class Shooter extends SubsystemBase {
       .inverted(false);
 
       config.closedLoop
-     /*  .p(defaultP)
+      .p(defaultP)
       .i(defaultI)
-      .d(defaultD); */
-      .pidf(defaultP, defaultI, defaultD, defaultFf);
-  
+      .d(defaultD);    
 
       config2
       .follow(LeadShooterMotor);

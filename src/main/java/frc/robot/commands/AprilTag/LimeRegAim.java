@@ -4,13 +4,10 @@
 
 package frc.robot.commands.AprilTag;
 
-import edu.wpi.first.networktables.NetworkTable;
-import edu.wpi.first.networktables.NetworkTableEntry;
 import edu.wpi.first.networktables.NetworkTableInstance;
 import edu.wpi.first.wpilibj.smartdashboard.SmartDashboard;
 import edu.wpi.first.wpilibj2.command.Command;
 import edu.wpi.first.math.interpolation.InterpolatingDoubleTreeMap;
-import frc.robot.Constants;
 import frc.robot.subsystems.LimeLight;
 import frc.robot.subsystems.Shooter;
 

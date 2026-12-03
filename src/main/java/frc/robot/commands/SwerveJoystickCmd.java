@@ -17,8 +17,10 @@ import frc.robot.subsystems.SwerveSubsystem;
 public class SwerveJoystickCmd extends Command {
   /** Creates a new SwerveJoystickCmd. */
   private final SwerveSubsystem swerveSubsystem;
+
+  @SuppressWarnings("unused") // just ignore the issue
   private final boolean fieldOrientedFunction;
-  ////XboxController xbox;  //TCXbox
+
   CommandXboxController xbox;  //TCXbox
 
   double maxSpeedMPS;

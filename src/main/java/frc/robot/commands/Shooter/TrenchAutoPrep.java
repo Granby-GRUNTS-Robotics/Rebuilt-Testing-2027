@@ -7,11 +7,8 @@ package frc.robot.commands.Shooter;
 import edu.wpi.first.wpilibj2.command.ParallelCommandGroup;
 
 import frc.robot.Constants;
-import frc.robot.commands.Carousel.AutoCarouselSpinUp;
 import frc.robot.commands.Carousel.TrenchCarouselSpinup;
-import frc.robot.commands.Feeder.AutoFeederSpinUp;
 import frc.robot.commands.Feeder.TrenchFeederSpinup;
-import frc.robot.commands.Intake.AutoIntakeCommand;
 import frc.robot.commands.Intake.TrenchIntakeSpinup;
 import frc.robot.subsystems.Carousel;
 import frc.robot.subsystems.Feeder;
